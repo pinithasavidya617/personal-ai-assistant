@@ -12,4 +12,4 @@ ui = gr.Interface(
     description="Type anything you like"
 )
 
-ui.launch()
+ui.launch(share=True)

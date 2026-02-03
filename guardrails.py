@@ -1,4 +1,7 @@
-def input_guardrail(state):
+from state import AgentState
+
+
+def input_guardrail(state : AgentState):
     input_text = state.get("input")
     blocked_words = {
         "bomb", "weapon", "drugs", "hack", "explosives", "terrorism"
