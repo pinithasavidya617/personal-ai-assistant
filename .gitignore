@@ -9,3 +9,6 @@ venv/
 ENV/
 # Environment variables (secrets)
 .env
+
+# PyCharm
+.idea/
